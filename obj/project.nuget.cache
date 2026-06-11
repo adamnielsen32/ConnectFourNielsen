@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kr5qiVcBf74=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Adam\\Documents\\byui\\spring2026\\cse325\\ConnectFour\\ConnectFourNielsen\\ConnectFourNielsen.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Adam\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.7\\microsoft.aspnetcore.app.internal.assets.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
